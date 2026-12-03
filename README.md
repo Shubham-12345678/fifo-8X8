@@ -10,9 +10,9 @@ RTL design and functional verification of an 8-byte (8x8) synchronous FIFO buffe
 * **`top_fifo_tb.v`**: Self-contained testbench verifying reset behavior, sequential writes (`00`, `05`, `0a`, `32`), and read-back latency.
 
 ## Simulation Waveform
-![Simulation Waveform](images/waveform%202026-12-03%20190953.png)
+![Simulation Waveform](<images/waveform.png/Screenshot 2026-12-03 190953.png>)
 
 ## Design Hierarchy
-![Design Hierarchy](images/hierarchy%202026-12-03%20190432.png)
+![Design Hierarchy](<images/hierarchy.png/Screenshot 2026-12-03 190432.png>)
 
 
